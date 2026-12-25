@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trupti Vibhute</title>
+<meta name="claude:search" content="A personal portfolio website for a cloud and security engineer. Tool logos cut out like stickers float around a changing line about the author, then drop and drift along the floor. A plain list of 14 projects shows each architecture diagram on hover. Below it are a train map of tools, four security and infrastructure toys, and experience cards that stack on scroll.">
+<meta name="description" content="Trupti Vibhute builds cloud infrastructure and tests how it breaks. Projects in AWS, Terraform, Kubernetes and cloud security.">
+<meta property="og:title" content="Trupti Vibhute, cloud and security">
+<meta property="og:description" content="14 projects with their architecture, a train map of the tools behind them, and four things to try.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://trupti-vibhute.github.io/">
+<meta property="og:image" content="https://trupti-vibhute.github.io/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/gabarito.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <a class="logo" href="#main" aria-label="Trupti Vibhute, top of page"><img src="icon.svg" width="30" height="30" alt=""><span>Trupti</span></a>
+  <nav aria-label="Main"><a href="#projects">Projects</a><a href="#playground">Tools</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
+</header>
+
+<main id="main">
+  <section class="hero" id="landing">
+    <div class="stage-pin" id="stage">
+      <div id="sky" aria-hidden="true"></div>
+      <div class="intro">
+        <h1><span class="sr">I'm Trupti. I build cloud infrastructure, run Kubernetes clusters, test web apps for holes, ship with GitHub Actions, automate with Python and lead 300+ cloud students.</span><span aria-hidden="true">I'm Trupti, and I <span id="turn"></span></span></h1>
+        <p>Final-year engineering student in Mumbai, looking for a cloud, DevOps or cloud security role.</p>
+        <p class="actions"><a class="btn" href="#projects">See my projects</a><a class="btn ghost" href="#contact">Get in touch</a><button type="button" id="pause"></button></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2 class="huge">Projects<i aria-hidden="true"></i></h2>
+    <div class="table">
+      <div id="beside"><div id="preview" aria-live="polite"></div></div>
+      <div class="side">
+        <p class="cols" aria-hidden="true"><span>Name</span><span>What it does</span><span>Code</span><span></span></p>
+        <ul id="rows"></ul>
+        <p class="caption">Lab projects were built with AI assistance and tested on local machines, never deployed to a real cloud. Their code is not public yet.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="playground">
+    <div class="head">
+      <h2 class="two">Tools I've worked with. <span>Pick a stop and the train takes you there.</span></h2>
+    </div>
+    <div class="play">
+      <div class="map" id="map" role="group" aria-label="Tools as stops on five train lines. Use the arrow keys to move between stops."></div>
+      <div class="board" id="board"></div>
+      <div class="rides"><p id="rides-label">Follow a project</p><ul id="rides" aria-labelledby="rides-label"></ul></div>
+      <p class="sr" id="board-live" aria-live="polite"></p>
+    </div>
+
+    <div class="head second">
+      <h2 class="two">Four things to try. <span>They all break safely.</span></h2>
+    </div>
+    <div class="toys">
+      <article class="toy">
+        <div class="toy-text"><h3>Nothing happens until you apply</h3>
+        <p class="status" id="apply-status" aria-live="polite">Plan: 4 to add, 0 to change, 0 to destroy.</p></div>
+        <div class="stage"><ul id="apply-out" class="plan"></ul><button type="button" class="btn hold" id="apply"><span>Hold to apply</span></button></div>
+      </article>
+      <article class="toy">
+        <div class="toy-text"><h3>Delete a pod, get a new one</h3>
+        <p class="status" id="pods-status" aria-live="polite"></p></div>
+        <div class="stage"><div id="pods" class="pods"></div></div>
+      </article>
+      <article class="toy">
+        <div class="toy-text"><h3>Read someone else's invoice</h3>
+        <p class="status" id="inv-status" aria-live="polite"></p></div>
+        <div class="stage invoice">
+          <div class="address"><label for="inv-id">/invoice/</label><button type="button" id="inv-down" aria-label="Previous invoice">−</button><input id="inv-id" type="text" inputmode="numeric" maxlength="4" value="1042"><button type="button" id="inv-up" aria-label="Next invoice">+</button></div>
+          <div id="inv-out" class="paper"></div>
+          <label class="switch"><input type="checkbox" id="inv-fix"><i></i> Check who owns it</label>
+        </div>
+      </article>
+      <article class="toy">
+        <div class="toy-text"><h3>This app only shows photos. What can go?</h3>
+        <p class="status" id="perms-status" aria-live="polite"></p>
+        <button type="button" class="text-link" id="perms-reset">Give it everything again</button></div>
+        <div class="stage"><ul id="perms" class="perms"></ul></div>
+      </article>
+    </div>
+    <p class="caption">All names, invoices and pods here are made up.</p>
+  </section>
+
+  <section id="experience">
+    <h2 class="huge">Experience<i aria-hidden="true"></i></h2>
+    <div class="stack" id="stack">
+      <article class="role" style="--paper:#d8cffd">
+        <div class="sheet">
+          <p class="facts"><b>Leader</b><span>Vidyalankar Institute of Technology</span><span>June 2026 to now</span></p>
+          <h3>AWS Student Builder&nbsp;Group</h3>
+          <div class="proof">
+            <p class="count"><span class="sr">300+</span><b aria-hidden="true"><span data-count="300">300</span>+</b> students in one cloud community</p>
+            <div class="did"><p>I lead the group at my college, and I organise and host its cloud workshops. I also volunteer with HaxNation Mumbai, where I've organised cybersecurity meetups.</p></div>
+          </div>
+          <div class="people" id="people" aria-hidden="true"></div>
+        </div>
+      </article>
+      <article class="role" style="--paper:#ffd0da">
+        <div class="sheet">
+          <p class="facts"><b>VAPT and web security analyst</b><span>Mumbai</span><span>January to April 2026</span></p>
+          <h3>Secure Cyber&nbsp;Future</h3>
+          <div class="proof">
+            <p class="count"><span class="sr">12+</span><b aria-hidden="true"><span data-count="12">12</span>+</b> OWASP Top 10 issues found in client web apps</p>
+            <div class="did"><p>I tested by hand and with Burp Suite. Each report rated the issue, proved it and said what to fix first.</p>
+            <ul class="found"><li><span>SQL injection</span></li><li><span>Cross-site scripting</span></li><li><span>Broken access control</span></li><li><span>CORS misconfiguration</span></li></ul></div>
+          </div>
+        </div>
+      </article>
+      <article class="role" style="--paper:#cbdffc">
+        <div class="sheet">
+          <p class="facts"><b>Red team analyst</b><span>HADES framework</span><span>June to July 2025</span></p>
+          <h3>DeepCytes Cyber&nbsp;Labs</h3>
+          <div class="proof">
+            <p class="count"><span class="sr">50%</span><b aria-hidden="true"><span data-count="50">50</span>%</b> less manual scanning time</p>
+            <div class="did"><p>I automated the hunt for subdomains that someone else could take over, and built a Python pipeline that runs four recon tools in a row.</p>
+            <ol class="chain"><li>Subfinder</li><li>Amass</li><li>Subjack</li><li>Nuclei</li></ol></div>
+          </div>
+        </div>
+      </article>
+      <div class="dwell"></div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="head"><h2 class="two">Tester first. <span>Cloud builder now.</span></h2></div>
+    <div class="work">
+      <article><p class="when">August 2023 to May 2027</p><h3>B.Tech, Computer Science and Electronics</h3><p class="where">Vidyalankar Institute of Technology, Mumbai</p><p>Minors in cybersecurity and in AI and machine learning.</p></article>
+      <article><p class="when">TryHackMe</p><h3>Top 2%</h3><p>Jr Penetration Tester, Security Engineer, DevSecOps and Web Security Fundamentals.</p></article>
+      <article><p class="when">CDAC India</p><h3>Cloud Computing and Advanced Linux</h3><p>I have also taken courses in AWS with Terraform, DevOps and MLOps.</p></article>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2 class="two">Hiring for cloud, DevOps or cloud security? <span>I'm in Mumbai and open to relocating.</span></h2>
+    <p class="actions"><a class="btn light" href="https://www.linkedin.com/in/trupti-vibhute-182835274" target="_blank" rel="noopener">Message me on LinkedIn</a><a class="btn line" href="https://github.com/trupti-vibhute" target="_blank" rel="noopener">See my GitHub</a></p>
+    <div class="name" aria-hidden="true"><img src="img/stickers/kubernetes.webp" alt=""><img src="img/stickers/docker.webp" alt=""><img src="img/stickers/terraform.webp" alt=""><b>Trupti Vibhute</b></div>
+    <footer><p>© 2026 Trupti Vibhute</p><p>Made in Mumbai, with help from Claude</p><a href="#main">Back to top</a></footer>
+  </section>
+</main>
+<dialog id="project" aria-labelledby="project-title"><button type="button" id="project-close" aria-label="Close">×</button><div id="project-body"></div></dialog>
+
+<script src="js/icons.js"></script>
+<script src="js/projects.js"></script>
+<script src="js/diagram.js"></script>
+<script src="js/hero.js"></script>
+<script src="js/list.js"></script>
+<script src="js/metro.js"></script>
+<script src="js/stack.js"></script>
+<script src="js/playground.js"></script>
+</body>
+</html>
