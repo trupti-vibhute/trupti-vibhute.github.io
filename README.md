@@ -24,6 +24,7 @@ Put these files in a public repository named `YOUR-USERNAME.github.io`, then cho
 | Tools, their groups, how they connect and what is said about them | `ZONES` and `WIRES` in `js/system.js` |
 | Headline, experience and contact | `index.html` |
 | The changing line about me, its speed and the floating logos | `LINES`, `EVERY` and `NAMES` in `js/hero.js` |
+| After any change to the CSS or JavaScript | raise the `?v=` numbers in `index.html`, so visitors do not get old files |
 | Colours | the top of `css/site.css`, and `KINDS` in `js/projects.js` |
 
 A project's code link appears once it has a `repo` address, and its row then says GitHub instead of Lab. When every project is public, remove the note under the list in `index.html`.
