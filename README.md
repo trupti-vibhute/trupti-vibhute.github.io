@@ -1,6 +1,6 @@
 # Portfolio website
 
-My portfolio: a line about me that keeps changing while tool logos float around it, a plain list of projects that shows each architecture diagram on hover, my tools as a live architecture diagram, and my experience as cards that stack as you scroll.
+My portfolio: a line about me that keeps changing while tool logos float around it, a plain list of projects that shows each architecture diagram on hover, my tools as huge words that spill out their logos, and my experience as cards that stack as you scroll.
 
 Plain HTML, CSS and JavaScript. No build step, no tracking, and nothing loaded from other sites. Built with AI assistance (Claude).
 
@@ -21,7 +21,7 @@ Put these files in a public repository named `YOUR-USERNAME.github.io`, then cho
 | To change | Edit |
 | --- | --- |
 | A project, its diagram or its link | `js/projects.js` |
-| Tools, their groups, how they connect and what is said about them | `ZONES` and `WIRES` in `js/system.js` |
+| Tools, their groups and what is said about them | `GROUPS` in `js/words.js` |
 | Headline, experience and contact | `index.html` |
 | The changing line about me, its speed and the floating logos | `LINES`, `EVERY` and `NAMES` in `js/hero.js` |
 | After any change to the CSS or JavaScript | raise the `?v=` numbers in `index.html`, so visitors do not get old files |
