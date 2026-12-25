@@ -1,5 +1,11 @@
 // Icons, generated once. Brand marks: Simple Icons (CC0). Others: Lucide (ISC).
 const ICONS = {
+ "arrow-left": {
+  "s": "<path d=\"m12 19-7-7 7-7\" /><path d=\"M19 12H5\" />"
+ },
+ "play": {
+  "s": "<path d=\"M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z\" />"
+ },
  "terraform": {
   "f": 1,
   "s": "<path d=\"M1.44 0v7.575l6.561 3.79V3.787zm21.12 4.227l-6.561 3.791v7.574l6.56-3.787zM8.72 4.23v7.575l6.561 3.787V8.018zm0 8.405v7.575L15.28 24v-7.578z\"/>"

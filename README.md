@@ -22,6 +22,7 @@ Put these files in a public repository named `YOUR-USERNAME.github.io`, then cho
 | --- | --- |
 | A project, its diagram or its link | `js/projects.js` |
 | Tools, their groups and what is said about them | `GROUPS` in `js/words.js` |
+| The bank break-in: attacks, fixes and rules | `WAYS` in `js/heist.js` |
 | Headline, experience and contact | `index.html` |
 | The changing line about me, its speed and the floating logos | `LINES`, `EVERY` and `NAMES` in `js/hero.js` |
 | After any change to the CSS or JavaScript | raise the `?v=` numbers in `index.html`, so visitors do not get old files |

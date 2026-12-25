@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Trupti Vibhute</title>
-<meta name="claude:search" content="A personal portfolio website for a cloud and security engineer. Tool logos cut out like stickers float around a changing line about the author, then drop and drift along the floor. A plain list of 14 projects shows each architecture diagram on hover. Below it are huge words that spill out tool logos, four security and infrastructure toys, and experience cards that stack on scroll.">
+<meta name="claude:search" content="A personal portfolio website for a cloud and security engineer. Tool logos cut out like stickers float around a changing line about the author, then drop and drift along the floor. A plain list of 14 projects shows each architecture diagram on hover. Below it are huge words that spill out tool logos, a simulated bank break-in that shows how each cloud attack is caught and fixed, and experience cards that stack on scroll.">
 <meta name="description" content="Trupti Vibhute builds cloud infrastructure and tests how it breaks. Projects in AWS, Terraform, Kubernetes and cloud security.">
 <meta property="og:title" content="Trupti Vibhute, cloud and security">
-<meta property="og:description" content="14 projects with their architecture, the tools behind them, and four things to try.">
+<meta property="og:description" content="14 projects with their architecture, the tools behind them, and a made-up bank you can try to rob.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://trupti-vibhute.github.io/">
 <meta property="og:image" content="https://trupti-vibhute.github.io/img/share.jpg">
@@ -15,7 +15,7 @@
 <meta name="theme-color" content="#ffffff">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/gabarito.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="css/site.css?v=12251209">
+<link rel="stylesheet" href="css/site.css?v=12251230">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -53,38 +53,18 @@
       <h2 class="two">Tools I've worked with. <span>Grouped by the job they do.</span></h2>
     </div>
     <ul class="words" id="words"></ul>
+  </section>
 
+  <section id="bank">
     <div class="head second">
-      <h2 class="two">Four things to try. <span>They all break safely.</span></h2>
+      <h2 class="two">Rob this bank. <span>It's invented. The mistakes are real.</span></h2>
     </div>
-    <div class="toys">
-      <article class="toy">
-        <div class="toy-text"><h3>Nothing happens until you apply</h3>
-        <p class="status" id="apply-status" aria-live="polite">Plan: 4 to add, 0 to change, 0 to destroy.</p></div>
-        <div class="stage"><ul id="apply-out" class="plan"></ul><button type="button" class="btn hold" id="apply"><span>Hold to apply</span></button></div>
-      </article>
-      <article class="toy">
-        <div class="toy-text"><h3>Delete a pod, get a new one</h3>
-        <p class="status" id="pods-status" aria-live="polite"></p></div>
-        <div class="stage"><div id="pods" class="pods"></div></div>
-      </article>
-      <article class="toy">
-        <div class="toy-text"><h3>Read someone else's invoice</h3>
-        <p class="status" id="inv-status" aria-live="polite"></p></div>
-        <div class="stage invoice">
-          <div class="address"><label for="inv-id">/invoice/</label><button type="button" id="inv-down" aria-label="Previous invoice">−</button><input id="inv-id" type="text" inputmode="numeric" maxlength="4" value="1042"><button type="button" id="inv-up" aria-label="Next invoice">+</button></div>
-          <div id="inv-out" class="paper"></div>
-          <label class="switch"><input type="checkbox" id="inv-fix"><i></i> Check who owns it</label>
-        </div>
-      </article>
-      <article class="toy">
-        <div class="toy-text"><h3>This app only shows photos. What can go?</h3>
-        <p class="status" id="perms-status" aria-live="polite"></p>
-        <button type="button" class="text-link" id="perms-reset">Give it everything again</button></div>
-        <div class="stage"><ul id="perms" class="perms"></ul></div>
-      </article>
+    <div class="heist" id="heist">
+      <div class="thief"></div>
+      <div class="bank" aria-live="polite"></div>
+      <div class="verdict" hidden></div>
     </div>
-    <p class="caption">All names, invoices and pods here are made up.</p>
+    <p class="caption">A simulation. The Bank of Nowhere, its keys and its customers don't exist, and nothing here touches a real system. Rules checked in December 2026.</p>
   </section>
 
   <section id="experience">
@@ -145,13 +125,13 @@
 </main>
 <dialog id="project" aria-labelledby="project-title"><button type="button" id="project-close" aria-label="Close">×</button><div id="project-body"></div></dialog>
 
-<script src="js/icons.js?v=12251209"></script>
-<script src="js/projects.js?v=12251209"></script>
-<script src="js/diagram.js?v=12251209"></script>
-<script src="js/hero.js?v=12251209"></script>
-<script src="js/list.js?v=12251209"></script>
-<script src="js/words.js?v=12251209"></script>
-<script src="js/stack.js?v=12251209"></script>
-<script src="js/playground.js?v=12251209"></script>
+<script src="js/icons.js?v=12251230"></script>
+<script src="js/projects.js?v=12251230"></script>
+<script src="js/diagram.js?v=12251230"></script>
+<script src="js/hero.js?v=12251230"></script>
+<script src="js/list.js?v=12251230"></script>
+<script src="js/words.js?v=12251230"></script>
+<script src="js/stack.js?v=12251230"></script>
+<script src="js/heist.js?v=12251230"></script>
 </body>
 </html>
